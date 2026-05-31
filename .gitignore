@@ -11,31 +11,46 @@ AGENTS.md
 graphify-out/
 
 # Python
+api/.venv/
 .venv/
 __pycache__/
 *.pyc
 *.pyo
 requirements.lock
 
-# Node
+# Database files
+*.db
+*.db-shm
+*.db-wal
+api/knaq.db
+*.sqlite
+*.sqlite3
+
+# Node / Next
+web/node_modules/
 node_modules/
+web/.next/
+.next/
+web/out/
+out/
+web/coverage/
 dist/
 build/
-.next/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
 # OS
 .DS_Store
-
-# Database files
-*.db
-*.sqlite
-*.sqlite3
+Thumbs.db
 
 # Logs
 *.log
 logs/
 
-# Test coverage
+# Test / type / lint caches
 .coverage
 htmlcov/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
