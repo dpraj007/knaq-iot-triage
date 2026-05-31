@@ -1,0 +1,41 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Claude local files
+.claude/
+AGENTS.md
+
+# Knowledge graph output (optional to commit)
+graphify-out/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+requirements.lock
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+
+# OS
+.DS_Store
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
